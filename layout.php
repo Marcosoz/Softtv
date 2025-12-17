@@ -86,8 +86,8 @@ $NombreUsuario = $_SESSION["username"];
                 <a href="<?= BASE_URL ?>/paneles/listado_contratos.php" class="text-decoration-none">
                     <div class="card dashboard-card shadow-sm">
                         <div class="card-body">
-                            <h5 class="card-title"><i class="bi bi-people"></i> Listado de clientes y contratos</h5>
-                            <p class="card-text text-muted">Informacion de Abonados, Contratos, Direcciones.</p>
+                            <h5 class="card-title"><i class="bi bi-people"></i> Clientes y contratos por TV Cable</h5>
+                            <p class="card-text text-muted">Informacion de abonados por contratos de tv cable coaxial.</p>
                         </div>
                     </div>
                 </a>
@@ -160,6 +160,18 @@ $NombreUsuario = $_SESSION["username"];
                         <div class="card-body">
                             <h5 class="card-title"><i class="bi bi-card-checklist"></i>Listado de Paquetes Digitales</h5>
                             <p class="card-text text-muted">Lista de los clientes con sus correspondientes paquetes digitales.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Listado de abonados -->
+            <div class="col-md-6 col-lg-4">
+                <a href="<?= BASE_URL ?>/paneles/listado_abonado.php" class="text-decoration-none">
+                    <div class="card dashboard-card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-card-checklist"></i>Listado de abonados</h5>
+                            <p class="card-text text-muted">Lista los datos de cada cliente con su estado actual.</p>
                         </div>
                     </div>
                 </a>

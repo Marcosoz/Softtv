@@ -8,6 +8,11 @@ $id_filtro = isset($_GET['id_ab_fib']) && $_GET['id_ab_fib'] !== ''
     ? intval($_GET['id_ab_fib'])
     : null;
 
+// ===== FILTRO POR CODIGO =====
+$codigo_filtro = isset($_GET['nro_fibra_fib']) && $_GET['nro_fibra_fib'] !== ''
+    ? trim($_GET['nro_fibra_fib'])
+    : null;
+
 
 // Recuperar todos los registros
 $lista = FibraAbonado::obtenerTodos();
@@ -21,6 +26,20 @@ if ($id_filtro !== null) {
     // Reindexar array
     $lista = array_values($lista);
 }
+
+// Aplicar filtro por CODIGO FIBRA
+if ($codigo_filtro !== null) {
+    $lista = array_filter($lista, function ($fibra) use ($codigo_filtro) {
+        return stripos($fibra->getNroFibraFib(), $codigo_filtro) !== false;
+    });
+
+    $lista = array_values($lista);
+}
+
+
+    // Reindexar array
+    $lista = array_values($lista);
+
 // Crear array de conteos
 $conteoFabricantes = [];
 
@@ -81,6 +100,15 @@ foreach ($lista as $fibra) {
                         class="form-control"
                         placeholder="Ingrese ID"
                         value="<?= htmlspecialchars($id_filtro ?? '') ?>">
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Filtrar por código de fibra</label>
+                    <input type="text"
+                        name="nro_fibra_fib"
+                        class="form-control"
+                        placeholder="Ingrese Codigo"
+                        value="<?= htmlspecialchars($codigo_filtro ?? '') ?>">
                 </div>
 
                 <div class="col-md-4 d-flex align-items-end">

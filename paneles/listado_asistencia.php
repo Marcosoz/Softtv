@@ -166,7 +166,7 @@ function buildUrl($page, $desde, $hasta, $tipo_solicitud)
                     <thead>
                         <tr class="text-center">
                             <th>Tipo de Solicitud</th>
-                            <th>ID Abonado</th>
+                            <th>Número de abonado</th>
                             <th>Descripción completa</th>
                             <th>Fecha</th>
                             <th>Estado</th>

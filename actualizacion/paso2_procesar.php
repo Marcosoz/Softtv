@@ -13,6 +13,7 @@ $archivoOrigen   = __DIR__ . '/temp/backup_original.sql';
 $archivoDestino  = __DIR__ . '/temp/backup_procesado.sql';
 
 $tablasPermitidas = [
+    'abonado',
     'asistencia_abonado',
     'contrato',
     'estado_ab',

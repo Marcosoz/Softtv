@@ -143,7 +143,7 @@ $tipos_contrato = [
 
     <div class="container mt-5">
 
-        <h2 class="mb-4 text-center">Listado de Clientes y Contratos</h2>
+        <h2 class="mb-4 text-center">Listado de Clientes por contratos de TV Cable</h2>
 
         <a href="../layout.php" class="btn btn-secondary mb-3">
             Volver al inicio
@@ -166,7 +166,7 @@ $tipos_contrato = [
                 </div>
 
                 <div class="col-md-3">
-                    <label class="form-label">ID Abonado</label>
+                    <label class="form-label">Número de abonado</label>
                     <input type="number"
                         name="id_ab_ct"
                         class="form-control"
@@ -228,7 +228,7 @@ $tipos_contrato = [
 
                     <thead>
                         <tr class="text-center">
-                            <th>Numero Abonado</th>
+                            <th>Número de abonado</th>
                             <th>Tipo de Contrato</th>
                             <th>Nombre</th>
                             <th>Dirección</th>
